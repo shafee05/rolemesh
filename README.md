@@ -1,4 +1,4 @@
-# Premium Skill Set Composer
+# Rolemesh — the right skills, meshed by role
 
 By **Mohammad Shafee**. For anyone whose AI has many skills installed and
 still picks the wrong one — or only one.
@@ -32,6 +32,8 @@ Copy this folder into your skills directory (`~/.claude/skills/`,
 common skill folders automatically; pass `--roots a,b,c` for custom locations.
 
 ## Version
+
+1.2.0, 22 December 2026. Renamed to Rolemesh — small, simple, unique. Same engine.
 
 1.1.0, 22 December 2026. Three modes: Auto (best set shown before work, default), Guided (questions first, set from answers), Options (A/B/C candidate sets to choose).
 

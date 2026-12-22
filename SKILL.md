@@ -1,11 +1,11 @@
 ---
-name: premium-skill-set-composer
+name: rolemesh
 description: Find the exact set of installed skills a task needs — never one skill, a team with one owner per role — so normal work becomes premium, professional, elegant output. Use before any video, reel, image, poster, 3D graphics, animation, motion graphics or website task, whenever many skills are installed and the AI might pick the wrong one or only one, and when the user says use the best skills, pick the right skills, premium set, or Shadow auto/swarm for visual work.
 ---
 
 Copyright (c) 2026 Mohammad Shafee. This skill is an original work by Mohammad Shafee.
 
-# Premium Skill Set Composer
+# Rolemesh
 
 One skill makes normal work. The right set makes premium work. A reel is not
 "a video skill": it is direction + visual/3D + motion + voice + captions +

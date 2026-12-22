@@ -76,7 +76,7 @@ CURATED = {
  "chatterbox-tts": (["voice/audio"], 5), "fish-speech": (["voice/audio"], 5),
  "nextjs-turbopack": (["build/framework"], 5), "copywriting": (["copy/content"], 6),
  "hallmark": (["design-system"], 4), "claude-shorts": (["direction/script"], 4),
- "premium-skill-set-composer": ([], -99),  # never picks itself
+ "rolemesh": ([], -99),  # never picks itself
  "omni-skill-router": ([], -99),
 }
 # One primary per conflict group; the rest may only enter via a different role.
@@ -211,7 +211,7 @@ def main():
         for task, kind in cases.items():
             r = compose(task, skills)
             good = r["deliverable"] == kind and len(r["picked"]) >= 4 \
-                and "premium-skill-set-composer" not in r["picked"]
+                and "rolemesh" not in r["picked"]
             ok &= good
             print(("PASS" if good else "FAIL"), task, "->", r["deliverable"], r["picked"])
         print(f"scanned {len(skills)} installed skills")
