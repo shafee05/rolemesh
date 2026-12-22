@@ -43,3 +43,5 @@ deterministic composer script with conflict and gap handling, self-test.
 Copyright (c) 2026 Mohammad Shafee. All rights reserved. Personal install and
 use with any AI is permitted. Copying, modifying, redistributing or commercial
 use needs prior written permission. See LICENSE.
+
+Pairs with [Omni Skill Router](https://github.com/shafee05/omni-skill-router): Omni routes the task, Composer builds the exact skill set.
