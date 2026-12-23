@@ -7,38 +7,44 @@ Normal work comes from one skill. Premium, professional, elegant work comes
 from the exact set: direction, visual/3D, motion, voice, captions, render and
 a quality check for a reel; design system, build, motion, 3D, copy and audit
 for a website; composition, generation, typography, colour and check for a
-poster. This skill scans your installed skills, fills every role with the best
+poster. This skill reviews your installed skill names and descriptions, fills every role with the best
 one for that job, resolves conflicts (one motion engine, one framework, one
 generator), names missing roles honestly, and fixes the execution order.
 
 ## Use it
 
-```bash
-python3 scripts/compose.py "premium 3d explainer reel with voice and captions"
-python3 scripts/compose.py --json "luxury perfume poster, bold typography"
-python3 scripts/compose.py --self-test
-```
+Install the folder in your AI's skills directory and ask for the work.
+SKILL.md makes the AI compose the set first using
+references/selection-rules.md, read only the chosen skills, and build in role
+order. Three modes: Auto shows the best set before work, Guided asks the few
+questions that change the set, Options offers A best fit, B alternatives,
+C lean and fast. Works in any AI: plain Markdown only, no executable code.
 
-Or just install the folder in your AI's skills directory and ask for the work;
-SKILL.md makes the AI compose the set first, read only the chosen skills, and
-build in role order. Works in any AI: plain Markdown plus one dependency-free
-Python script. No code execution? SKILL.md carries the role tables for doing
-the same selection by hand.
+## Safety
+
+Guidance text only, no executable code. Read-only by default. Installing,
+downloading, running code, uploading, publishing, posting, sending, deleting
+or spending each need your explicit approval for that exact action. Never
+share passwords or codes in chat; use official sign-in or a secure vault.
+Platform rules and licences are respected.
 
 ## Install
 
-Copy this folder into your skills directory (`~/.claude/skills/`,
-`~/workspace/custom-skills/`, or your tool's equivalent). The composer scans
-common skill folders automatically; pass `--roots a,b,c` for custom locations.
+Get the ZIP from this repository's GitHub page using your browser, unzip
+it, and copy the folder into your tool's skills directory yourself.
 
 ## Version
+
+1.2.1, 23 December 2026. Safety hardening, same function: selection logic
+moved from script to references/selection-rules.md, no executable code,
+permission-first Safety section.
 
 1.2.0, 22 December 2026. Renamed to Rolemesh — small, simple, unique. Same engine.
 
 1.1.0, 22 December 2026. Three modes: Auto (best set shown before work, default), Guided (questions first, set from answers), Options (A/B/C candidate sets to choose).
 
 1.0.0, 22 December 2026. First release: role tables for video/image/website,
-deterministic composer script with conflict and gap handling, self-test.
+deterministic composer with conflict and gap handling, self-test.
 
 ## Licence
 
@@ -46,4 +52,4 @@ Copyright (c) 2026 Mohammad Shafee. All rights reserved. Personal install and
 use with any AI is permitted. Copying, modifying, redistributing or commercial
 use needs prior written permission. See LICENSE.
 
-Pairs with [Omni Skill Router](https://github.com/shafee05/omni-skill-router): Omni routes the task, Composer builds the exact skill set.
+Pairs with [Omni Skill Router](https://github.com/shafee05/omni-skill-router): Omni routes the task, Rolemesh builds the exact skill set.

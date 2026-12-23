@@ -29,14 +29,15 @@ each, only skills that are really useful), then build with exactly those
 skills and report them again with the result. Never silently use other
 skills; a swap mid-work is announced with its reason.
 
-Mode 1, Auto (default): `compose.py "<task>"` — best set immediately, shown
-before work starts, no questions unless a missing fact changes the result.
-Mode 2, Guided: `compose.py --mode guided "<task>"` — the tool searches the
-library, asks the few questions that change the set (format, style, voice,
-character, platform), and the answers go back into the task text; the final
-set is delivered alongside the actual work. Use when the user asks for
+Mode 1, Auto (default): apply references/selection-rules.md to the task —
+best set immediately, shown before work starts, no questions unless a
+missing fact changes the result.
+Mode 2, Guided: ask the few questions that change the set (format, style,
+voice, character, platform, listed in references/selection-rules.md), add
+the answers to the task text, then apply the selection rules; the final set
+is delivered alongside the actual work. Use when the user asks for
 questions, or the task is too vague to pick honestly.
-Mode 3, Options: `compose.py --mode options "<task>"` — three candidate sets
+Mode 3, Options: three candidate sets from the selection rules
 (A best fit, B alternative picks, C lean/fast); the user replies A, B, C or a
 mix, and only the chosen set is used. Present as plain text options; respect
 any chat where the user banned option lists/widgets — there, show the single
@@ -45,15 +46,10 @@ auto set as plain lines instead.
 ## Protocol, every task
 
 1. State the deliverable in one line: what exists when done, format, audience.
-2. Run the composer if code execution exists:
-   `python3 scripts/compose.py "<task in the user's words + format + style>"`
-   It scans installed skill folders (`~/workspace/custom-skills`,
-   `/opt/muse/skills`, `~/.claude/skills`, `~/.codex/skills`, `~/.muse/skills`;
-   override with `--roots`), reads every SKILL.md frontmatter, and returns the
-   set with scores, rejected near-misses and gaps. `--json` for machine use,
-   `--self-test` to verify it works on this machine.
-   No code execution: do the same by hand with the role tables below — list
-   installed skills, score by description keywords, fill roles in order.
+2. Apply references/selection-rules.md: classify the deliverable, score
+   installed skills by name and one-line description for each role in order,
+   apply curated boosts and conflict rules, record rejected near-misses and
+   gaps. Read-only: names and descriptions only, no code runs.
 3. Sanity-swap: read the one-line description of each pick. If a pick clearly
    belongs to another role (keyword accidents happen), swap in the best
    rejected near-miss for that role and say why in one line. Never keep a
@@ -64,7 +60,7 @@ auto set as plain lines instead.
    advise inside their role, they do not override the owner.
 6. Build in role order (direction before motion, design system before build,
    composition before generation, check last). Preview first for visual work:
-   screenshot/render, approval, then final build, deploy or post.
+   screenshot/render, approval, then final build; deploy or post only on explicit approval.
 7. Verify with the quality-check pick before calling it done. Report short:
    the set used (role → skill), what was made, what was verified, any gap.
 
@@ -102,16 +98,20 @@ one owner per role.
 - Synergy over fame: prefer combinations that hand off cleanly (script skill
   whose output the caption skill consumes, 3D skill whose renders the motion
   skill animates) over individually famous skills that fight.
-- User-named skill or tool always enters the set; composer fills around it.
+- User-named skill or tool always enters the set; selection fills around it.
 - Learn corrections: when the owner corrects a pick or an output, that class
   of mistake never repeats; the next similar task starts from the corrected
   set and standard, final product first, not a fresh draft.
+
+## Safety, permission first
+
+This skill is guidance text only. It contains no executable code and grants no permissions by itself. Read-only by default: selecting skills, planning and drafting need no extra approval. Before installing anything, downloading files, running code, uploading, publishing, posting, sending messages, deleting data or spending money, explain the exact action and get the user's explicit approval for that action, unless the user already clearly requested that exact action in this conversation. Never ask for, accept, store or repeat passwords, codes or private keys in chat; sign-in happens through the official sign-in page or a secure vault. Respect platform rules and licences; never help bypass access controls, safety checks or payment requirements.
 
 ## Premium quality gate
 
 Nothing normal, simple or basic ships. Every deliverable is professional,
 premium and elegant: real depth/light/reflection where visual, exact words and
 numbers where written, verified before it is shown as done. If verification
-cannot run, say exactly what remains unchecked. Publish, post, send, spend or
-delete only on the user's explicit ask for that exact action. Original work
+cannot run, say exactly what remains unchecked. Install, download, run code, upload, publish, post, send, spend or
+delete only on the user's explicit approval for that exact action. Original work
 only — learn methods from references, never copy assets, text or branding.
