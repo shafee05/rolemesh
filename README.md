@@ -35,6 +35,8 @@ it, and copy the folder into your tool's skills directory yourself.
 
 ## Version
 
+1.2.3, 27 December 2026. Best-of-similar precedence aligned with Omni 12-best-of-similar: primary best owns each role, fallbacks only on failure, narrow specialty or user naming. Previous 1.2.2: Six-task finder test passed after curated owners added for Pinterest, job mail, skill upload and trading; generic role tables added.
+
 1.2.1, 23 December 2026. Safety hardening, same function: selection logic
 moved from script to references/selection-rules.md, no executable code,
 permission-first Safety section.
