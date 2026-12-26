@@ -80,6 +80,30 @@ copywriting owns copy/content, 6. hallmark owns design-system, 4.
 claude-shorts owns direction/script, 4. A curated boost applies only when
 that skill is actually installed; unknown skills compete on keywords alone.
 
+
+27 Dec 2026 curated additions, tested on six tasks: reelforge-studio owns
+direction/script for batch video work, 6. castlock-sixty owns direction for
+character-consistent shorts, 6. xafam-viral-hooks owns hook/script for XAFAM,
+5. faster-whisper owns captions/typography timing, 6. piper-tts is backup
+voice/audio only, 3, never final voice when a fluent voice skill exists.
+stage-type-motion and orbital-codex-motion own motion for faceless explainers,
+5 each, one primary only. remotion-skills owns edit/render discipline, 5.
+immersed_logo_batch_check owns quality-check for Pinterest pin batches, 7.
+mirrorline owns copy/content hooks, 6. job_application_mail_integrity owns core
+for job application mail, 8, with career-ops support 5 and email-management
+support 4; never invent skills, never mail without approval. skill-spector
+owns quality-check for skill upload safety, 7. shipshape-32 and
+prelaunch-security-audit own verify/audit for sites and apps, 6 each.
+stock-analysis owns core for trading analysis, 6, trader-risk owns
+quality-check/risk, 6; analysis only, never guaranteed tips.
+
+Generic role tables by deliverable, one owner each: Pinterest/image batch:
+concept -> generation -> typography/brand -> colour/finish -> batch-check.
+Career/mail: core integrity -> resume/document -> copy -> send-check, approval
+before sending. Code/repo upload: core build -> docs/README -> safety/quality
+check -> verify-live, approval before upload. Trading: data/analysis ->
+chart/visual -> risk check -> report, no trade execution without the user.
+
 ## Step 4, conflicts, one primary only
 
 Motion engines gsap-official, anime-js, motion-dev, motion-dev-animations:
@@ -123,3 +147,7 @@ fills direction, visual, motion, voice, captions, edit and check roles.
 Luxury perfume poster with bold typography classifies as image. Elegant
 landing page with 3d hero and scroll animation classifies as website. If a
 check example classifies wrong, re-read the task words before selecting.
+
+## Best-of-similar precedence, aligned with Omni
+
+When two skills fit the same role, never score them as equals. Apply Omni references/12-best-of-similar.md precedence first: the listed primary best owns the role; fallback/support skills enter only if primary is unavailable, fails verification, the role is exactly their narrow specialty, or the user names them. Curated boosts must not overturn a precedence primary for the same role. Key primaries: video-generation, explainer-videos, explainer_reel_check, reelforge-studio, gsap-official, webcraft-atelier, impeccable, threejs-skills, higgsfield-generate, locked_reference_image_check, chatterbox-tts, faster-whisper, ffmpeg, wide-research, documents, job_application_mail_integrity, stock-analysis, social-publishing, immersed_logo_batch_check, prelaunch-security-audit, shipshape-32, ponytail.
